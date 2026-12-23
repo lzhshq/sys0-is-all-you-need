@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f2ed" />
+    <meta name="description" content="sys0 is all you need，面向 FR3 七轴机械臂的交互式学习导览。" />
+    <title>sys0 is all you need · 项目导览</title>
+  </head>
+  <body>
+    <div class="site-shell guide-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="sys0 is all you need 首页">
+          <span class="brand-mark" aria-hidden="true">s<span>0</span></span>
+          <span class="brand-name">sys0 is all you need<small>FR3 LEARNING GUIDE</small></span>
+        </a>
+        <nav class="main-nav" aria-label="主导航">
+          <a class="active" href="#roadmap">学习地图</a>
+          <a href="#demos">演示合集</a>
+        </nav>
+        <a class="header-cta" href="#unit-01">进入仿真 <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <main id="top">
+        <section class="guide-hero" aria-labelledby="hero-title">
+          <div class="guide-hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span>FR3 · 7 DOF · 浏览器学习项目</p>
+            <h1 id="hero-title">从模型出发，<br /><em>一路走到柔顺控制。</em></h1>
+            <p class="guide-lede">sys0 is all you need 是一份围绕 Franka Research 3 展开的机械臂学习地图。理论章节、数值验证与浏览器实验逐步补齐。</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#roadmap">查看学习地图 <span aria-hidden="true">↓</span></a>
+              <a class="text-link" href="#unit-01"><span class="play-icon" aria-hidden="true">▶</span>打开 FR3 仿真</a>
+            </div>
+            <div class="guide-facts" aria-label="项目概况">
+              <div><strong>07</strong><span>转动关节</span></div>
+              <div><strong>08</strong><span>规划单元</span></div>
+              <div><strong>01</strong><span>可运行仿真</span></div>
+            </div>
+          </div>
+          <aside class="guide-index" aria-label="项目学习流程">
+            <div class="guide-index-top"><span>PROJECT INDEX</span><span>SYS / 00</span></div>
+            <div class="guide-index-title">学习循环</div>
+            <div class="guide-cycle">
+              <div><span>01</span><strong>推导</strong><small>从假设与定义开始</small></div>
+              <i aria-hidden="true">↓</i>
+              <div><span>02</span><strong>实现</strong><small>把关系写成可运行算法</small></div>
+              <i aria-hidden="true">↓</i>
+              <div><span>03</span><strong>验证</strong><small>检查误差、边界与失败</small></div>
+            </div>
+            <div class="guide-index-foot"><span>MODEL</span><strong>FRANKA RESEARCH 3</strong></div>
+          </aside>
+        </section>
+
+        <section class="roadmap-section section-wrap guide-roadmap" id="roadmap">
+          <div class="section-heading">
+            <div><p class="eyebrow">LEARNING MAP · 00—08</p><h2>学习地图</h2></div>
+            <p>按顺序进入主题。每个单元会连接推导、实验和验证记录。</p>
+          </div>
+          <div class="guide-phase-row" aria-label="学习阶段">
+            <span>01—03　运动学</span><span>04—05　动力学</span><span>06—08　辨识与控制</span>
+          </div>
+          <div class="module-grid guide-module-grid">
+            <a class="module-card module-current" href="#unit-01">
+              <div class="module-top"><span class="module-number">01</span><span class="module-state"><i></i>可运行</span></div>
+              <div class="module-icon icon-model" aria-hidden="true"><span></span><span></span><span></span></div>
+              <h3>FR3 与仿真模型</h3><p>模型结构 · 关节交互</p><span class="module-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#unit-02" class="module-card"><div class="module-top"><span class="module-number">02</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-frames" aria-hidden="true"><span></span><span></span><span></span></div><h3>变换与正运动学</h3><p>坐标系 · 位姿递推</p><span class="module-arrow" aria-hidden="true">↗</span></a>
+            <a href="#unit-03" class="module-card"><div class="module-top"><span class="module-number">03</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-jacobian" aria-hidden="true"><span>J</span><i></i></div><h3>Jacobian 与奇异性</h3><p>速度映射 · 局部运动</p><span class="module-arrow" aria-hidden="true">↗</span></a>
+            <a href="#unit-04" class="module-card module-featured"><div class="module-top"><span class="module-number">04</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-ik" aria-hidden="true"><span>IK</span><i>↗</i></div><h3>逆运动学比较</h3><p>多算法 · 公平对照</p><span class="module-arrow" aria-hidden="true">↗</span></a>
+            <a href="#unit-05" class="module-card"><div class="module-top"><span class="module-number">05</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-dynamics" aria-hidden="true"><span>τ</span><i></i></div><h3>逆动力学 · RNEA</h3><p>递推过程 · 力矩验证</p><span class="module-arrow" aria-hidden="true">↗</span></a>
+            <a href="./parameter-identification.html" class="module-card module-featured"><div class="module-top"><span class="module-number">06</span><span class="module-state state-draft">内容起步</span></div><div class="module-icon icon-identify" aria-hidden="true"><span>θ</span><b>?</b></div><h3>动力学参数辨识</h3><p>可辨识性 · 物理一致性</p><span class="module-arrow" aria-hidden="true">↗</span></a>
+            <a href="#unit-07" class="module-card"><div class="module-top"><span class="module-number">07</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-gravity" aria-hidden="true"><span>g</span><i>↓</i></div><h3>重力补偿</h3><p>模型补偿 · 参数影响</p><span class="module-arrow" aria-hidden="true">↗</span></a>
+            <a href="#unit-08" class="module-card"><div class="module-top"><span class="module-number">08</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-control" aria-hidden="true"><span></span><span></span><span></span></div><h3>阻抗与导纳控制</h3><p>柔顺行为 · 接触响应</p><span class="module-arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+
+        <section class="chapter-board section-wrap chapter-first" id="unit-01">
+          <div class="chapter-board-head"><span class="chapter-board-number">01</span><div><p class="eyebrow">MODEL · SIMULATION</p><h2>FR3 与仿真模型</h2><p>先认识七个关节和仿真交互，再用统一模型进入后续章节。</p></div><span class="module-state"><i></i>可运行</span></div>
+          <div class="simulation-layout" aria-label="FR3 仿真与关节控制">
+            <div class="viewport-panel"><div class="viewport-toolbar"><span><i></i>三维视图</span><span>拖动旋转 <b>·</b> 滚轮缩放</span></div><div id="viewport" class="viewport" aria-label="FR3 完整三维模型视图"></div><div class="viewport-caption"><span>FR3 七轴动力学模型</span><span id="runtime-status" class="status status-loading" role="status">正在加载 MuJoCo…</span></div><div id="error-panel" class="error-panel" hidden></div></div>
+            <aside class="control-panel"><div class="panel-heading"><div><p class="eyebrow">关节位置控制</p><h3>目标关节角</h3></div><span class="unit">deg</span></div><div id="joint-controls" class="joint-controls" aria-live="polite"><p class="muted">等待模型加载…</p></div><div class="button-row"><button id="play-button" class="button button-primary" type="button" disabled>暂停仿真</button><button id="step-button" class="button" type="button" disabled>单步</button><button id="reset-button" class="button" type="button" disabled>复位</button></div><div class="readout-grid"><div class="readout"><span class="readout-label">仿真时间</span><strong id="simulation-time">—</strong></div><div class="readout"><span class="readout-label">关节 / 执行器</span><strong id="model-counts">—</strong></div></div><p class="panel-note">当前已验证模型加载、关节目标控制、暂停、单步和复位。算法实验会在对应单元逐步加入。</p></aside>
+          </div>
+        </section>
+        <section class="chapter-board chapter-board-compact section-wrap" id="unit-02"><div class="chapter-board-head"><span class="chapter-board-number">02</span><div><p class="eyebrow">KINEMATICS</p><h2>变换与正运动学</h2><p>从坐标系约定和齐次变换开始，逐节构造末端位姿。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>坐标变换</span><span>关节链递推</span><span>MuJoCo 位姿对照</span></div></section>
+        <section class="chapter-board chapter-board-compact section-wrap" id="unit-03"><div class="chapter-board-head"><span class="chapter-board-number">03</span><div><p class="eyebrow">JACOBIAN</p><h2>Jacobian 与奇异性</h2><p>建立关节速度到末端速度的映射，观察秩和条件数随构型变化。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>几何 Jacobian</span><span>奇异值</span><span>有限差分验证</span></div></section>
+        <section class="chapter-board chapter-board-compact section-wrap" id="unit-04"><div class="chapter-board-head"><span class="chapter-board-number">04</span><div><p class="eyebrow">INVERSE KINEMATICS</p><h2>逆运动学比较</h2><p>对同一目标比较转置法、伪逆、阻尼最小二乘、零空间与约束优化。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>误差收敛</span><span>限位与奇异场景</span><span>公平对照</span></div></section>
+        <section class="chapter-board chapter-board-compact section-wrap" id="unit-05"><div class="chapter-board-head"><span class="chapter-board-number">05</span><div><p class="eyebrow">INVERSE DYNAMICS · RNEA</p><h2>逆动力学与递归牛顿—欧拉</h2><p>从单刚体和二连杆算例出发，逐步验证 FR3 关节力矩。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>正向递推</span><span>反向递推</span><span>MuJoCo 对照</span></div></section>
+        <section class="chapter-board chapter-board-compact section-wrap" id="unit-06"><div class="chapter-board-head"><span class="chapter-board-number">06</span><div><p class="eyebrow">PARAMETER IDENTIFICATION</p><h2>动力学参数辨识</h2><p>从单连杆推导线性回归，依次走过激励、数据采集、最小二乘和独立轨迹验证，再推广到多连杆。</p></div><span class="module-state state-draft">理论草稿</span></div><div class="chapter-board-tags"><span>单连杆起步</span><span>激励与采集</span><span>LS / WLS · 独立验证</span></div><p class="chapter-link"><a href="./parameter-identification.html">打开本章独立网页，阅读单连杆逆动力学回归与公式推导 <span aria-hidden="true">↗</span></a></p>
+        </section>
+        <section class="chapter-board chapter-board-compact section-wrap" id="unit-07"><div class="chapter-board-head"><span class="chapter-board-number">07</span><div><p class="eyebrow">GRAVITY COMPENSATION</p><h2>重力补偿</h2><p>从静态逆动力学构造补偿力矩，观察参数误差产生的残余力矩。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>重力项</span><span>符号与坐标约定</span><span>稳态误差</span></div></section>
+        <section class="chapter-board chapter-board-compact section-wrap" id="unit-08"><div class="chapter-board-head"><span class="chapter-board-number">08</span><div><p class="eyebrow">COMPLIANT CONTROL</p><h2>阻抗与导纳控制</h2><p>从运动跟踪走向柔顺交互，比较力、位移和稳定性表现。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>阻抗</span><span>导纳</span><span>接触响应</span></div></section>
+
+        <section class="demo-section section-wrap guide-demos" id="demos">
+          <div class="section-heading demo-heading">
+            <div><p class="eyebrow">SIMULATION HIGHLIGHTS</p><h2>仿真演示合集</h2></div>
+            <p>选择主题查看演示状态。片段只在实验完成并验证后加入。</p>
+          </div>
+          <div class="demo-gallery">
+            <div class="demo-selector" role="tablist" aria-label="选择仿真演示主题">
+              <button class="demo-option selected" type="button" role="tab" aria-selected="true" data-demo="model"><span class="demo-option-number">01</span><span class="demo-option-copy"><strong>七轴关节操控</strong><small>FR3 模型 · MuJoCo</small></span><span class="demo-option-arrow">↗</span></button>
+              <button class="demo-option" type="button" role="tab" aria-selected="false" data-demo="ik"><span class="demo-option-number">02</span><span class="demo-option-copy"><strong>多种 IK 求解对照</strong><small>伪逆 · DLS · 零空间</small></span><span class="demo-option-arrow">↗</span></button>
+              <button class="demo-option" type="button" role="tab" aria-selected="false" data-demo="rnea"><span class="demo-option-number">03</span><span class="demo-option-copy"><strong>RNEA 力矩递推</strong><small>正向与反向递推</small></span><span class="demo-option-arrow">↗</span></button>
+              <button class="demo-option" type="button" role="tab" aria-selected="false" data-demo="identify"><span class="demo-option-number">04</span><span class="demo-option-copy"><strong>参数辨识与验证</strong><small>激励轨迹 · 力矩误差</small></span><span class="demo-option-arrow">↗</span></button>
+              <button class="demo-option" type="button" role="tab" aria-selected="false" data-demo="compliance"><span class="demo-option-number">05</span><span class="demo-option-copy"><strong>柔顺接触控制</strong><small>阻抗 · 导纳响应</small></span><span class="demo-option-arrow">↗</span></button>
+            </div>
+            <div class="demo-stage" role="tabpanel" aria-live="polite" aria-labelledby="demo-title">
+              <div class="demo-stage-head"><span class="demo-stage-kicker"><i></i><span id="demo-status">交互仿真可用</span></span><span class="demo-stage-index" id="demo-index">DEMO 01 / 05</span></div>
+              <div class="demo-media" id="demo-media" data-demo="model">
+                <div class="demo-media-grid" aria-hidden="true"></div>
+                <div class="demo-media-content"><span class="media-mark" aria-hidden="true">▶</span><span class="media-state" id="media-state">GIF 待录制</span><strong id="demo-visual-title">七轴关节操控</strong><p id="media-description">当前已有可交互仿真，演示片段将在录制和检查后加入。</p><a class="button button-dark" href="#unit-01" id="demo-action">打开交互仿真 <span aria-hidden="true">↗</span></a></div>
+              </div>
+              <div class="demo-caption"><div><h3 id="demo-title">七轴关节操控</h3><p id="demo-description">拖动七个关节目标，观察 FR3 姿态变化。</p></div><span class="demo-tag" id="demo-tag">交互可用</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="guide-start section-wrap" aria-label="开始使用">
+          <div><p class="eyebrow">START HERE</p><h2>先从 FR3 仿真开始</h2><p>熟悉模型和浏览器交互，再沿学习地图进入理论单元。</p></div>
+          <a class="button button-light" href="#unit-01">回到仿真单元 <span aria-hidden="true">↗</span></a>
+        </section>
+      </main>
+      <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">s<span>0</span></span><span class="brand-name">sys0 is all you need<small>LEARN · DERIVE · VERIFY</small></span></a><span>FR3 交互式学习导览</span><a href="#top">回到顶部 ↑</a></footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

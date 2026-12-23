@@ -1,0 +1,25 @@
+{
+  "name": "fr3-browser-check",
+  "version": "1.0.0",
+  "description": "Browser validation for MuJoCo WebAssembly with a lightweight Franka Research 3 model.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite browser-check --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "@mujoco/mujoco": "^4.2.0",
+    "katex": "^0.19.1",
+    "markdown-it": "^15.2.1",
+    "three": "^0.188.0"
+  }
+}

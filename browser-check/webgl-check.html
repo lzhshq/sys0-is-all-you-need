@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>WebGL capability check</title><pre id="result">testing</pre><script>
+const result = { userAgent: navigator.userAgent, webglConstructor: typeof WebGLRenderingContext, webgl2Constructor: typeof WebGL2RenderingContext, contexts: {} };
+for (const name of ['webgl2', 'webgl', 'experimental-webgl']) {
+  try {
+    const canvas = document.createElement('canvas');
+    const context = canvas.getContext(name);
+    result.contexts[name] = context ? { created: true, version: context.getParameter(context.VERSION), renderer: context.getParameter(context.RENDERER), vendor: context.getParameter(context.VENDOR) } : { created: false };
+  } catch (error) { result.contexts[name] = { created: false, error: String(error) }; }
+}
+document.querySelector('#result').textContent = JSON.stringify(result, null, 2);
+</script>

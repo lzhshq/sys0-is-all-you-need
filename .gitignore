@@ -1,0 +1,5 @@
+node_modules/
+browser-check/dist/
+
+# Local reference book is not part of the public course site
+/book.pdf
