@@ -33,21 +33,20 @@
             </div>
             <div class="guide-facts" aria-label="项目概况">
               <div><strong>07</strong><span>转动关节</span></div>
-              <div><strong>08</strong><span>规划单元</span></div>
-              <div><strong>01</strong><span>可运行仿真</span></div>
+              <div><strong>02</strong><span>已发布阅读单元</span></div>
+              <div><strong>01</strong><span>浏览器仿真模型</span></div>
             </div>
           </div>
-          <aside class="guide-index" aria-label="项目学习流程">
-            <div class="guide-index-top"><span>PROJECT INDEX</span><span>SYS / 00</span></div>
-            <div class="guide-index-title">学习循环</div>
-            <div class="guide-cycle">
-              <div><span>01</span><strong>推导</strong><small>从假设与定义开始</small></div>
-              <i aria-hidden="true">↓</i>
-              <div><span>02</span><strong>实现</strong><small>把关系写成可运行算法</small></div>
-              <i aria-hidden="true">↓</i>
-              <div><span>03</span><strong>验证</strong><small>检查误差、边界与失败</small></div>
+          <aside class="guide-index guide-current" aria-label="当前学习主题">
+            <div class="guide-index-top"><span>CURRENT LEARNING TRACK</span><span>06 / ID</span></div>
+            <p class="guide-current-kicker">参数辨识 · 从小模型到七轴</p>
+            <h2>先把回归看清，<br />再让 FR3 提供数据。</h2>
+            <p class="guide-current-copy">从单连杆牛顿—欧拉推导开始，接着检查可辨识性与物理一致性。下一步将进入 FR3 七轴激励与力矩采集。</p>
+            <div class="guide-current-links">
+              <a href="./parameter-identification.html">01 单连杆回归 <span aria-hidden="true">↗</span></a>
+              <a href="./identifiability.html">02 可辨识性 <span aria-hidden="true">↗</span></a>
             </div>
-            <div class="guide-index-foot"><span>MODEL</span><strong>FRANKA RESEARCH 3</strong></div>
+            <div class="guide-index-foot"><span>ROBOT</span><strong>FRANKA RESEARCH 3 · 7 DOF</strong></div>
           </aside>
         </section>
 
@@ -69,7 +68,7 @@
             <a href="#unit-03" class="module-card"><div class="module-top"><span class="module-number">03</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-jacobian" aria-hidden="true"><span>J</span><i></i></div><h3>Jacobian 与奇异性</h3><p>速度映射 · 局部运动</p><span class="module-arrow" aria-hidden="true">↗</span></a>
             <a href="#unit-04" class="module-card module-featured"><div class="module-top"><span class="module-number">04</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-ik" aria-hidden="true"><span>IK</span><i>↗</i></div><h3>逆运动学比较</h3><p>多算法 · 公平对照</p><span class="module-arrow" aria-hidden="true">↗</span></a>
             <a href="#unit-05" class="module-card"><div class="module-top"><span class="module-number">05</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-dynamics" aria-hidden="true"><span>τ</span><i></i></div><h3>逆动力学 · RNEA</h3><p>递推过程 · 力矩验证</p><span class="module-arrow" aria-hidden="true">↗</span></a>
-            <a href="./parameter-identification.html" class="module-card module-featured"><div class="module-top"><span class="module-number">06</span><span class="module-state">单连杆交互</span></div><div class="module-icon icon-identify" aria-hidden="true"><span>θ</span><b>?</b></div><h3>动力学参数辨识</h3><p>单连杆回归 · 噪声与验证</p><span class="module-arrow" aria-hidden="true">↗</span></a>
+            <a href="./parameter-identification.html" class="module-card module-featured"><div class="module-top"><span class="module-number">06</span><span class="module-state">进行中 · 2 单元</span></div><div class="module-icon icon-identify" aria-hidden="true"><span>θ</span><b>?</b></div><h3>动力学参数辨识</h3><p>单连杆回归 · 可辨识性 · FR3 数据</p><span class="module-arrow" aria-hidden="true">↗</span></a>
             <a href="#unit-07" class="module-card"><div class="module-top"><span class="module-number">07</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-gravity" aria-hidden="true"><span>g</span><i>↓</i></div><h3>重力补偿</h3><p>模型补偿 · 参数影响</p><span class="module-arrow" aria-hidden="true">↗</span></a>
             <a href="#unit-08" class="module-card"><div class="module-top"><span class="module-number">08</span><span class="module-state state-planned">规划中</span></div><div class="module-icon icon-control" aria-hidden="true"><span></span><span></span><span></span></div><h3>阻抗与导纳控制</h3><p>柔顺行为 · 接触响应</p><span class="module-arrow" aria-hidden="true">↗</span></a>
           </div>
@@ -86,7 +85,7 @@
         <section class="chapter-board chapter-board-compact section-wrap" id="unit-03"><div class="chapter-board-head"><span class="chapter-board-number">03</span><div><p class="eyebrow">JACOBIAN</p><h2>Jacobian 与奇异性</h2><p>建立关节速度到末端速度的映射，观察秩和条件数随构型变化。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>几何 Jacobian</span><span>奇异值</span><span>有限差分验证</span></div></section>
         <section class="chapter-board chapter-board-compact section-wrap" id="unit-04"><div class="chapter-board-head"><span class="chapter-board-number">04</span><div><p class="eyebrow">INVERSE KINEMATICS</p><h2>逆运动学比较</h2><p>对同一目标比较转置法、伪逆、阻尼最小二乘、零空间与约束优化。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>误差收敛</span><span>限位与奇异场景</span><span>公平对照</span></div></section>
         <section class="chapter-board chapter-board-compact section-wrap" id="unit-05"><div class="chapter-board-head"><span class="chapter-board-number">05</span><div><p class="eyebrow">INVERSE DYNAMICS · RNEA</p><h2>逆动力学与递归牛顿—欧拉</h2><p>从单刚体和二连杆算例出发，逐步验证 FR3 关节力矩。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>正向递推</span><span>反向递推</span><span>MuJoCo 对照</span></div></section>
-        <section class="chapter-board chapter-board-compact section-wrap" id="unit-06"><div class="chapter-board-head"><span class="chapter-board-number">06</span><div><p class="eyebrow">PARAMETER IDENTIFICATION</p><h2>动力学参数辨识</h2><p>从单连杆推导线性回归，通过噪声、激励切换和独立轨迹检查最小二乘结果，再推广到多连杆。</p></div><span class="module-state">单连杆交互</span></div><div class="chapter-board-tags"><span>五项回归系数</span><span>宽角度与窄角度激励</span><span>QR 最小二乘 · 独立验证</span></div><p class="chapter-link"><a href="./parameter-identification.html">打开单连杆辨识实验与公式推导 <span aria-hidden="true">↗</span></a></p>
+        <section class="chapter-board chapter-board-compact section-wrap" id="unit-06"><div class="chapter-board-head"><span class="chapter-board-number">06</span><div><p class="eyebrow">PARAMETER IDENTIFICATION</p><h2>动力学参数辨识</h2><p>先从单连杆建立回归，再检查可辨识性与物理一致性，随后推进到 FR3 七轴仿真数据。</p></div><span class="module-state">2 个阅读单元</span></div><div class="chapter-board-tags"><span>Newton–Euler 回归</span><span>最小参数与秩</span><span>线性摩擦</span><span>后续：FR3 激励与力矩采集</span></div><p class="chapter-link"><a href="./parameter-identification.html">01　单连杆回归与交互实验 <span aria-hidden="true">↗</span></a><a href="./identifiability.html">02　可辨识性与物理一致性 <span aria-hidden="true">↗</span></a></p>
         </section>
         <section class="chapter-board chapter-board-compact section-wrap" id="unit-07"><div class="chapter-board-head"><span class="chapter-board-number">07</span><div><p class="eyebrow">GRAVITY COMPENSATION</p><h2>重力补偿</h2><p>从静态逆动力学构造补偿力矩，观察参数误差产生的残余力矩。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>重力项</span><span>符号与坐标约定</span><span>稳态误差</span></div></section>
         <section class="chapter-board chapter-board-compact section-wrap" id="unit-08"><div class="chapter-board-head"><span class="chapter-board-number">08</span><div><p class="eyebrow">COMPLIANT CONTROL</p><h2>阻抗与导纳控制</h2><p>从运动跟踪走向柔顺交互，比较力、位移和稳定性表现。</p></div><span class="module-state state-planned">规划中</span></div><div class="chapter-board-tags"><span>阻抗</span><span>导纳</span><span>接触响应</span></div></section>

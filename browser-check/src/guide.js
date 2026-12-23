@@ -18,8 +18,8 @@ const demoDetails = {
   },
   identify: {
     index: 'DEMO 04 / 05', title: '单连杆参数辨识', description: '调整数据激励和测量噪声，查看回归系数、矩阵条件性与独立轨迹误差。',
-    visualTitle: '单连杆参数辨识', mediaState: '交互章节可用 · GIF 待录制', mediaDescription: '已加入可重复的合成数据与最小二乘实验，演示片段将在录制和检查后加入。',
-    status: '单连杆实验可用', tag: '交互实验', action: '打开参数辨识实验', href: './parameter-identification.html', ready: false,
+    visualTitle: '单连杆参数辨识', mediaState: '交互章节可用 · GIF 尚未录制', mediaDescription: '章节内可运行合成数据与最小二乘实验。动画片段会在录制和检查后加入。',
+    status: '章节交互可用', tag: '实验可运行', action: '打开交互章节', href: './parameter-identification.html', ready: true,
   },
   compliance: {
     index: 'DEMO 05 / 05', title: '柔顺接触控制', description: '后续比较阻抗和导纳控制下的位移、接触力与响应。',
