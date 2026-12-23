@@ -5,6 +5,7 @@ import './style.css';
 import './lesson.css';
 import oneLinkSource from '../../chapters/parameter-identification/01-one-link-inverse-dynamics-regression.mdx?raw';
 import identifiabilitySource from '../../chapters/parameter-identification/02-identifiability-and-physical-consistency.mdx?raw';
+import { mountOneLinkIdentificationLab } from './one-link-identification-lab.js';
 
 const markdown = new MarkdownIt({ html: false, linkify: true, typographer: true });
 
@@ -35,7 +36,11 @@ mathExpressions.forEach(({ expression, displayMode }, index) => {
   const replacement = displayMode ? `<div class="katex-display">${renderedMath}</div>` : renderedMath;
   renderedArticle = renderedArticle.replace(`<p>${token}</p>`, replacement).replace(token, replacement);
 });
+if (lessonId === 'one-link') {
+  renderedArticle = renderedArticle.replace('<p>ONE_LINK_IDENTIFICATION_LAB</p>', '<div data-one-link-identification-lab></div>');
+}
 article.innerHTML = renderedArticle;
+if (lessonId === 'one-link') mountOneLinkIdentificationLab(article.querySelector('[data-one-link-identification-lab]'));
 
 const headings = [...article.querySelectorAll('h2')];
 const toc = document.querySelector('#lesson-toc');
