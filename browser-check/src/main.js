@@ -265,7 +265,10 @@ function resizeViewport() {
 async function initialize() {
   try {
     createRenderer();
-    const response = await fetch('/fr3-browser.xml');
+    // GitHub project pages live below /<repository>/, so model assets must
+    // resolve from Vite's configured base instead of the domain root.
+    const assetUrl = (path) => new URL(`${import.meta.env.BASE_URL}${path}`, document.baseURI);
+    const response = await fetch(assetUrl('fr3-browser.xml'));
     if (!response.ok) throw new Error(`模型读取失败（HTTP ${response.status}）`);
     const xml = await response.text();
 
@@ -274,7 +277,7 @@ async function initialize() {
     const vfs = new mujoco.MjVFS();
     try {
       await Promise.all(meshFiles.map(async (file) => {
-        const assetResponse = await fetch(`/assets/${file}`);
+        const assetResponse = await fetch(assetUrl(`assets/${file}`));
         if (!assetResponse.ok) throw new Error(`网格资源读取失败 ${file}（HTTP ${assetResponse.status}）`);
         vfs.addBuffer(`assets/${file}`, new Uint8Array(await assetResponse.arrayBuffer()));
       }));
